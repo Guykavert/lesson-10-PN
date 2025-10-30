@@ -1,4 +1,5 @@
 selenium
 pytest
+allure-python-commons
 pytest-allure-adaptor
-allure-pytest
+webdriver-manager
